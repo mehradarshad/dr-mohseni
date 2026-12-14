@@ -1,0 +1,2 @@
+# Add one restricted word or phrase per line (whole-word matching).
+# Leave empty or add your own custom moderation keywords below:

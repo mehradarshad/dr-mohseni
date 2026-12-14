@@ -1,0 +1,39 @@
+# Secrets & Environment
+.env
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Database & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local data and credentials
+.env.*
+!.env.example
+*.session
+*.session-*
+*.db-*
+*.sqlite-*
+*.sqlite3-*
+result.json
+data/
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+dist/
+build/

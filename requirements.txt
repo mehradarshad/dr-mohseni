@@ -1,0 +1,5 @@
+python-telegram-bot[job-queue]>=22.8,<23
+httpx[socks]>=0.28.1,<1
+python-dotenv>=1.0,<2
+tzdata
+openai>=1.30,<4
