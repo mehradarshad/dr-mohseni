@@ -4,6 +4,10 @@ A Persian-first Telegram bot for groups where a conversation and a moderation co
 
 [راهنمای فارسی](docs/README.fa.md) · [Architecture and data](docs/architecture.md) · [Command reference](docs/commands.md)
 
+[**Download the 36-second animated walkthrough (MP4)**](https://github.com/mehradarshad/mehradarshad/releases/download/portfolio-demos-v1/dr-mohseni-walkthrough.mp4)
+
+This illustrated offline scenario shows how a moderator previews a rule and reverses a ban, even when the confirmation button is tapped twice. It uses simulated data.
+
 ![An ordinary Persian sentence and a kick command follow different paths](docs/cover.png)
 
 ## Try the command parser offline
